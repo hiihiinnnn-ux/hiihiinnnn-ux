@@ -29,6 +29,7 @@ focus:
   - System design, backend engineering and API development
   - Prompt engineering and model training
   - Network engineering and deployment
+  - Deployment engineering, CI/CD and cloud infrastructure
   - Databases, authentication and infrastructure
   - Linux internals and kernel-level systems (learning)
   - Arabic and English product experiences
@@ -37,7 +38,7 @@ focus:
 ## 02 / EL Ecosystem
 
 <div align="center">
-  <img src="./assets/ecosystem.svg" alt="EL ecosystem portfolio map: AI, infrastructure, operating systems, gaming, research and services" width="100%" />
+  <img src="./assets/ecosystem-v3.svg" alt="EL ecosystem portfolio map: AI, infrastructure, operating systems, gaming, research and services" width="100%" />
 </div>
 
 *Portfolio architecture — grouped by engineering domain, not a claim of runtime integration.*
@@ -133,6 +134,21 @@ focus:
 | Network engineering | Network fundamentals, router configuration and connectivity |
 | Deployment | VPS, Linux, Docker, cloud deployment and CI/CD |
 | Low-level systems (learning) | Linux internals, operating systems, kernel concepts and performance |
+
+### Deployment & DevOps Engineering
+
+I work across the software delivery lifecycle, from source control and automated checks to production deployments and controlled redeployments. My approach focuses on reproducible builds, secure environment configuration, database migrations, release verification, deployment logs, health checks and rollback planning.
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=githubactions,docker,linux,vercel,cloudflare&amp;theme=dark" alt="GitHub Actions, Docker, Linux, Vercel, Cloudflare" />
+</div>
+
+| Delivery stage | Engineering practices |
+| :--- | :--- |
+| Build & CI | GitHub Actions, automated tests and build validation |
+| Release & CD | Preview and production deployments, controlled redeployments |
+| Infrastructure | Vercel, Render, Faable, Neon and Cloudflare |
+| Operations | Deployment logs, health checks, secrets management and rollback planning |
 
 ## 06 / Certifications
 
