@@ -1,8 +1,9 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Ali Raed — AI Engineer &amp; Systems Builder" width="100%" />
+  <img src="./assets/header-v2.svg" alt="Ali Raed — AI Engineer &amp; Systems Builder" width="100%" />
   <br />
   <img src="./assets/focus.svg" alt="AI agents, model inference, system design and kernel-level interests" width="100%" />
   <br /><br />
+  <a href="https://e-os.space/"><img src="https://img.shields.io/badge/EL--OS-333333?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="EL-OS" /></a>
   <a href="https://elsai.space/"><img src="https://img.shields.io/badge/EL.ai-333333?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="EL.ai" /></a>
   <a href="https://graph.elsai.space/"><img src="https://img.shields.io/badge/EL_Engine-242424?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="EL Engine" /></a>
   <a href="https://www.instagram.com/elforai.co/"><img src="https://img.shields.io/badge/EL_for_AI-383838?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="EL for AI — AI Services" /></a>
@@ -51,7 +52,7 @@ focus:
 | **EL Engine** | Visual AI workspace for mind maps, architecture diagrams, agent workflows and local-model integrations, with review-before-apply controls. | [Explore EL Engine](https://graph.elsai.space/) |
 | **EL for AI** | AI services initiative focused on practical AI solutions, automation and engineering services. | [Instagram @elforai.co](https://www.instagram.com/elforai.co/) |
 | **Alsaf AI Engine** | Inference gateway, application keys, quotas and usage management. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
-| **EL-OS** | Operating systems engineering, Linux and kernel research. | [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
+| **EL-OS** | Operating systems engineering, Linux and kernel research. | [Website](https://e-os.space/) · [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
 | **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Repository](https://github.com/hiihiinnnn-ux/E-UPLINK) |
 
 ### Independent & university projects
@@ -225,7 +226,7 @@ interested_in:
   <a href="https://www.instagram.com/i64vn/"><img src="https://img.shields.io/badge/Personal_Instagram-333333?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram @i64vn" /></a>
   <a href="https://www.instagram.com/elforai.co/"><img src="https://img.shields.io/badge/AI_Services_@elforai.co-404040?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="AI Services Instagram @elforai.co" /></a>
   <br />
-  <a href="https://elsai.space/">EL.ai</a> · <a href="https://graph.elsai.space/">EL Engine</a> · <a href="https://github.com/hiihiinnnn-ux/prompt-engineering">EL's Prompt Engineering</a>
+  <a href="https://e-os.space/">EL-OS</a> · <a href="https://elsai.space/">EL.ai</a> · <a href="https://graph.elsai.space/">EL Engine</a> · <a href="https://github.com/hiihiinnnn-ux/prompt-engineering">EL's Prompt Engineering</a>
   <br /><br />
   <strong>Design the system. Build the intelligence.</strong>
 </div>
