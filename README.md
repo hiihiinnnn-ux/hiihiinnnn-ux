@@ -37,7 +37,7 @@ focus:
 ## 02 / EL Ecosystem
 
 <div align="center">
-  <img src="./assets/ecosystem.svg" alt="EL ecosystem portfolio map: AI, infrastructure, education, systems, games and research" width="100%" />
+  <img src="./assets/ecosystem.svg" alt="EL ecosystem portfolio map: AI, infrastructure, operating systems, gaming, research and services" width="100%" />
 </div>
 
 *Portfolio architecture — grouped by engineering domain, not a claim of runtime integration.*
@@ -49,12 +49,16 @@ focus:
 | **EL.ai** | Bilingual AI chat platform with Iraqi Arabic experiences, conversation history and model integration. | [Visit EL.ai](https://elsai.space/) |
 | **EL Engine** | Visual AI workspace for mind maps, architecture diagrams, agent workflows and local-model integrations, with review-before-apply controls. | [Explore EL Engine](https://graph.elsai.space/) |
 | **EL for AI** | AI services initiative focused on practical AI solutions, automation and engineering services. | [Instagram @elforai.co](https://www.instagram.com/elforai.co/) |
-| **Chipfinder** | Map-based discovery concept for electronics components and local suppliers in Iraq. | [Visit Chipfinder](https://chipfinder.space/) |
-| **Study AI** | AI-assisted study workspace with notes, summaries, quizzes and flashcards. | [Study AI](https://ai-study-frontend-vk2a.onrender.com/) |
 | **Alsaf AI Engine** | Inference gateway, application keys, quotas and usage management. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
-| **EL Ideas / نريدها** | University ideas, voting and moderation. | [Visit](https://ideas.elsai.space/) |
 | **EL-OS** | Operating systems engineering, Linux and kernel research. | [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
 | **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Repository](https://github.com/hiihiinnnn-ux/E-UPLINK) |
+
+### Independent & university projects
+
+| Project | Focus | Link |
+| :--- | :--- | :--- |
+| **Chipfinder** | Map-based discovery concept for electronics components and local suppliers in Iraq. | [Visit Chipfinder](https://chipfinder.space/) |
+| **EL Ideas / نريدها** | University ideas, voting and moderation. | [Visit](https://ideas.elsai.space/) |
 | **DARB** | Transport platform, reservations and operator tools. | [Repository](https://github.com/hiihiinnnn-ux/H) |
 
 ## 03 / Publication — EL's Prompt Engineering
@@ -181,7 +185,7 @@ building:
   - EL for AI: practical AI services and solutions
   - EL-OS: operating systems and kernel engineering
   - EL: UPLINK: Unreal Engine simulation
-  - Alsaf AI Engine, Study AI and EL Ideas
+  - Alsaf AI Engine and EL Ideas
   - AI agents, model integration and LLM workflows
   - Prompt engineering and model training
   - Network engineering and reliable deployment
