@@ -34,7 +34,15 @@ focus:
   - Arabic and English product experiences
 ```
 
-## 02 / Selected projects
+## 02 / EL Ecosystem
+
+<div align="center">
+  <img src="./assets/ecosystem.svg" alt="EL ecosystem portfolio map: AI, infrastructure, education, systems, games and research" width="100%" />
+</div>
+
+*Portfolio architecture — grouped by engineering domain, not a claim of runtime integration.*
+
+### Project directory
 
 | Project | What I'm building | Link |
 | :--- | :--- | :--- |
@@ -42,7 +50,12 @@ focus:
 | **EL Engine** | Visual AI workspace for mind maps, architecture diagrams, agent workflows and local-model integrations, with review-before-apply controls. | [Explore EL Engine](https://graph.elsai.space/) |
 | **EL for AI** | AI services initiative focused on practical AI solutions, automation and engineering services. | [Instagram @elforai.co](https://www.instagram.com/elforai.co/) |
 | **Chipfinder** | Map-based discovery concept for electronics components and local suppliers in Iraq. | [Visit Chipfinder](https://chipfinder.space/) |
-| **Study AI** | AI-assisted study workspace with notes, summaries, quizzes and flashcards. | In development |
+| **Study AI** | AI-assisted study workspace with notes, summaries, quizzes and flashcards. | [Study AI](https://ai-study-frontend-vk2a.onrender.com/) |
+| **Alsaf AI Engine** | Inference gateway, application keys, quotas and usage management. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
+| **EL Ideas / نريدها** | University ideas, voting and moderation. | [Visit](https://ideas.elsai.space/) |
+| **EL-OS** | Operating systems engineering, Linux and kernel research. | [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
+| **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Repository](https://github.com/hiihiinnnn-ux/E-UPLINK) |
+| **DARB** | Transport platform, reservations and operator tools. | [Repository](https://github.com/hiihiinnnn-ux/H) |
 
 ## 03 / Publication — EL's Prompt Engineering
 
@@ -132,10 +145,12 @@ focus:
 <img src="https://img.shields.io/badge/Google-Data_Analysis-333333?style=for-the-badge&amp;logo=google&amp;logoColor=white" alt="Google — Data Analysis" />
 <img src="https://img.shields.io/badge/Google-ML_%26_Advanced_AI_Techniques-333333?style=for-the-badge&amp;logo=google&amp;logoColor=white" alt="Google Certificate/Diploma — Machine Learning and Advanced AI Techniques" />
 
-**Additional diploma**
+**Additional diplomas**
 
 <img src="https://img.shields.io/badge/Diploma-Information_Technology_%26_Cloud_Services-454545?style=for-the-badge&amp;logoColor=white" alt="Diploma in Information Technology and Cloud Services" />
 <img src="https://img.shields.io/badge/Diploma-Advanced_Python_for_Data_Analysis-454545?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Diploma in Advanced Python for Data Analysis" />
+
+<img src="https://img.shields.io/badge/Advanced_Diploma-Computer_Engineering_Vision-454545?style=for-the-badge&amp;logoColor=white" alt="Advanced Diploma in Computer Engineering Vision" />
 
 </div>
 
@@ -164,6 +179,9 @@ building:
   - EL.ai and AI-powered applications
   - EL Engine: visual AI systems and agent workflows
   - EL for AI: practical AI services and solutions
+  - EL-OS: operating systems and kernel engineering
+  - EL: UPLINK: Unreal Engine simulation
+  - Alsaf AI Engine, Study AI and EL Ideas
   - AI agents, model integration and LLM workflows
   - Prompt engineering and model training
   - Network engineering and reliable deployment
