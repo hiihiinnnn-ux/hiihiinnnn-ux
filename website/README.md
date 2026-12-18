@@ -9,3 +9,7 @@ From this directory: `python -m http.server 8000`, then open `http://localhost:8
 ## Production
 
 Dedicated Vercel project `ali-raed-portfolio`, with Git root directory `website`, no framework or build/install dependencies, production domain `a.e-os.space`. No API keys, database, user tracking or changes to existing EL applications.
+
+## Workbench preview assets
+
+The local preview directory contains author-owned project assets: EL-OS website/captures/desktop.png; EL-Graph docs/screenshots/agent-studio.png; for-engineers public/art/command-world.webp; H apps/web/public/android-screenshots/0.2.0-en.webp; i src/app/icon.png; Engine apps/dashboard/public/brand/icon.png. Other previews are labeled concept illustrations. Original scalable system-style icons live in assets/app-icons.svg. The workbench supports mouse, touch and keyboard navigation; the introduction runs once per session (with a skip and replay action), and reduced-motion preferences disable the intro and motion effects.
