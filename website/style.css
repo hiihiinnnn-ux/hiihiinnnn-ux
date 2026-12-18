@@ -108,7 +108,7 @@
 .project-visual{height:clamp(200px,21vw,285px);padding:20px 22px 0;overflow:hidden;isolation:isolate}
 .project-visual .card-screen{position:relative;width:87%;border:1px solid #526279;border-radius:12px;overflow:hidden;box-shadow:0 18px 32px #0008;transform:translateY(12px) rotateX(2deg) rotateY(-5deg);transform-origin:bottom center;transition:transform .4s cubic-bezier(.2,.76,.25,1);background:#15191f}
 .project:hover .card-screen{transform:translateY(0) rotateX(0) rotateY(0) scale(1.025)}
-.project-visual .card-screen img{width:100%;height:auto}
+.project-visual .card-screen>img{width:100%;height:100%;object-fit:contain}
 .ai-visual{background:#233044}
 .os-visual{background:#262b33}
 .mini-caption{position:absolute;bottom:9px;left:12px;padding:4px 7px;border:1px solid #566375;background:#10151eea;border-radius:6px;color:#d2dfed;font:9px ui-monospace,monospace;z-index:2}
@@ -190,3 +190,16 @@
 #work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .card-screen{width:92%}
 .wb-panel.switch-in .demo-code{animation:code-lock .65s cubic-bezier(.2,.7,.2,1) both}
 @keyframes code-lock{0%{clip-path:inset(0 100% 0 0 round 7px)}100%{clip-path:inset(0 0 0 0 round 7px)}}
+
+/* Keep featured screen frames fully inside the preview and preserve native icon size. */
+.project-visual{padding:14px 20px 24px;place-items:center}
+.project-visual .card-screen{width:auto;height:100%;max-width:100%;aspect-ratio:1.7;transform:rotateY(-3deg);display:grid;place-items:center}
+.project-visual .card-screen .ai-demo{height:100%;aspect-ratio:auto}
+.project-visual .demo-top img{width:20px;height:20px;object-fit:cover}
+.os-visual .card-screen{aspect-ratio:1.6}
+#work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .card-screen{width:auto;height:100%;max-width:100%}
+#work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .project-visual{padding:10px 14px 22px}
+#work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .demo-sidebar{display:none}
+#work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .demo-layout{grid-template-columns:1fr}
+#work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .demo-code{display:none}
+@media(max-width:700px){.project-visual .card-screen{transform:none}.project-visual .card-screen .demo-sidebar{display:none}.project-visual .card-screen .demo-layout{grid-template-columns:1fr}}

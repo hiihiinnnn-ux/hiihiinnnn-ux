@@ -89,7 +89,7 @@ function playIntro(){
   introTimer=setTimeout(finishIntro,1050);
 }
 intro?.querySelector('.intro-skip')?.addEventListener('click',finishIntro);
-document.querySelector('.replay-intro')?.addEventListener('click',playIntro);
+document.querySelector('.replay-intro')?.addEventListener('click',()=>{if(!motion.matches){window.scrollTo({top:0,behavior:'instant'});playIntro();}});
 addEventListener('keydown',e=>{if(e.key==='Escape' && intro && !intro.hidden) finishIntro();});
 try{
   if(!sessionStorage.getItem('el-portfolio-intro-v2')&&!motion.matches){
