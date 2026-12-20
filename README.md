@@ -4,6 +4,7 @@
   <img src="./assets/focus.svg" alt="AI agents, model inference, system design and kernel-level interests" width="100%" />
   <br /><br />
   <a href="https://e-os.space/"><img src="https://img.shields.io/badge/EL--OS-333333?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="EL-OS" /></a>
+  <a href="https://github.com/hiihiinnnn-ux/ELYN"><img src="https://img.shields.io/badge/ELYN-333333?style=for-the-badge&amp;logo=llvm&amp;logoColor=white" alt="ELYN Systems Programming Language" /></a>
   <a href="https://elsai.space/"><img src="https://img.shields.io/badge/EL.ai-333333?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="EL.ai" /></a>
   <a href="https://graph.elsai.space/"><img src="https://img.shields.io/badge/EL_Engine-242424?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="EL Engine" /></a>
   <a href="https://www.instagram.com/elforai.co/"><img src="https://img.shields.io/badge/EL_for_AI-383838?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="EL for AI — AI Services" /></a>
@@ -19,7 +20,7 @@
 
 I'm an **AI Engineer and Systems Builder**, currently studying in the Software Department at the University of Babylon, College of Information Technology. My work focuses on AI engineering, LLM-powered products, system design, backend engineering and reliable infrastructure.
 
-I build AI applications and agents, work with prompt engineering and model training, integrate large language models (LLMs), design secure APIs and database architectures, and deploy real-world software products. My technical interests also include network engineering, Linux internals, kernel-level systems and performance. My work on EL.ai brings together AI model integration, Iraqi Arabic experiences, authentication, conversation management and production deployment. I'm also building **EL Engine**, a visual AI and agent-workflow workspace, and I authored *EL's Prompt Engineering: From Instructions to Intelligent Systems*.
+I build AI applications and agents, work with prompt engineering and model training, integrate large language models (LLMs), design secure APIs and database architectures, and deploy real-world software products. My technical interests also include network engineering, Linux internals, kernel-level systems and performance. My work on EL.ai brings together AI model integration, Iraqi Arabic experiences, authentication, conversation management and production deployment. I created **ELYN**, my own TypeScript-inspired systems programming language, designed for kernel, operating-system and low-level software development with a compiler architecture in TypeScript targeting native code through LLVM. I'm also building **EL Engine**, a visual AI and agent-workflow workspace, and I authored *EL's Prompt Engineering: From Instructions to Intelligent Systems*.
 
 ```yaml
 role: AI Engineer | Systems Builder
@@ -32,14 +33,15 @@ focus:
   - Network engineering and deployment
   - Deployment engineering, CI/CD and cloud infrastructure
   - Databases, authentication and infrastructure
-  - Linux internals and kernel-level systems (learning)
+  - Programming language design, compiler engineering and LLVM
+  - Linux internals and kernel-level systems
   - Arabic and English product experiences
 ```
 
 ## 02 / EL Ecosystem
 
 <div align="center">
-  <img src="./assets/ecosystem-v3.svg" alt="EL ecosystem portfolio map: AI, infrastructure, operating systems, gaming, research and services" width="100%" />
+  <img src="./assets/ecosystem-v3.svg" alt="EL ecosystem portfolio map: AI, infrastructure, EL-OS, ELYN systems programming language, gaming, research and services" width="100%" />
 </div>
 
 *Portfolio architecture — grouped by engineering domain, not a claim of runtime integration.*
@@ -53,6 +55,7 @@ focus:
 | **EL for AI** | AI services initiative focused on practical AI solutions, automation and engineering services. | [Instagram @elforai.co](https://www.instagram.com/elforai.co/) |
 | **Alsaf AI Engine** | Inference gateway, application keys, quotas and usage management. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
 | **EL-OS** | Operating systems engineering, Linux and kernel research. | [Website](https://e-os.space/) · [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
+| **ELYN** | My own systems programming language: TypeScript-inspired syntax, a TypeScript-based compiler architecture targeting LLVM native code, and a design focused on kernels, operating systems and low-level software. | [Repository](https://github.com/hiihiinnnn-ux/ELYN) |
 | **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Repository](https://github.com/hiihiinnnn-ux/E-UPLINK) |
 
 ### Independent & university projects
@@ -110,6 +113,8 @@ focus:
 
 </div>
 
+**Language project:** [ELYN](https://github.com/hiihiinnnn-ux/ELYN) · Systems programming · Compiler design · LLVM native-code target
+
 **Additional tools:** Neon · Render · Socket.IO · OpenRouter · Ollama · Google Maps APIs
 
 ## 05 / AI & Systems Engineering
@@ -134,7 +139,8 @@ focus:
 | Application security | Authentication, SSO, sessions and rate limiting |
 | Network engineering | Network fundamentals, router configuration and connectivity |
 | Deployment | VPS, Linux, Docker, cloud deployment and CI/CD |
-| Low-level systems (learning) | Linux internals, operating systems, kernel concepts and performance |
+| Systems & kernel engineering | Linux internals, operating-system architecture, kernel concepts and performance |
+| Language & compiler engineering | ELYN, TypeScript-inspired language design, LLVM code-generation target and low-level software |
 
 ### Deployment & DevOps Engineering
 
@@ -201,6 +207,7 @@ building:
   - EL Engine: visual AI systems and agent workflows
   - EL for AI: practical AI services and solutions
   - EL-OS: operating systems and kernel engineering
+  - ELYN: systems programming language and native compiler design
   - EL: UPLINK: Unreal Engine simulation
   - Alsaf AI Engine and EL Ideas
   - AI agents, model integration and LLM workflows
@@ -226,7 +233,7 @@ interested_in:
   <a href="https://www.instagram.com/i64vn/"><img src="https://img.shields.io/badge/Personal_Instagram-333333?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram @i64vn" /></a>
   <a href="https://www.instagram.com/elforai.co/"><img src="https://img.shields.io/badge/AI_Services_@elforai.co-404040?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="AI Services Instagram @elforai.co" /></a>
   <br />
-  <a href="https://e-os.space/">EL-OS</a> · <a href="https://elsai.space/">EL.ai</a> · <a href="https://graph.elsai.space/">EL Engine</a> · <a href="https://github.com/hiihiinnnn-ux/prompt-engineering">EL's Prompt Engineering</a>
+  <a href="https://e-os.space/">EL-OS</a> · <a href="https://elsai.space/">EL.ai</a> · <a href="https://graph.elsai.space/">EL Engine</a> · <a href="https://github.com/hiihiinnnn-ux/ELYN">ELYN</a> · <a href="https://github.com/hiihiinnnn-ux/prompt-engineering">EL's Prompt Engineering</a>
   <br /><br />
   <strong>Design the system. Build the intelligence.</strong>
 </div>

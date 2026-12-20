@@ -50,7 +50,7 @@
 .wb-info strong{font-size:21px;letter-spacing:-.7px;line-height:1.3}
 .wb-open{display:inline-flex;align-items:center;gap:12px;background:#e3edf9;color:#141b26;font-size:11px;font-weight:680;border-radius:18px;padding:9px 12px;white-space:nowrap}
 .wb-open:hover{background:#b4d8ff}
-.project-dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:10px 14px 15px;background:#11151a;border-top:1px solid #2d333c}
+.project-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:10px 14px 15px;background:#11151a;border-top:1px solid #2d333c}
 .dock-app{appearance:none;background:transparent;border:1px solid transparent;border-radius:14px;padding:9px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:7px;color:#a6adba;font-size:10px;line-height:1.1;position:relative;transition:transform .2s,border-color .2s,background .2s;min-width:0}
 .dock-app:hover{transform:translateY(-4px);background:#242b35}
 .dock-app[aria-pressed=true]{background:#252c36;border-color:#4a5c72;color:#eaf1fc}
@@ -203,3 +203,22 @@
 #work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .demo-layout{grid-template-columns:1fr}
 #work:has(.filter-bar button:not([data-filter="all"])[aria-pressed="true"]) .project.featured .demo-code{display:none}
 @media(max-width:700px){.project-visual .card-screen{transform:none}.project-visual .card-screen .demo-sidebar{display:none}.project-visual .card-screen .demo-layout{grid-template-columns:1fr}}
+
+/* ELYN language identity and architecture illustration. */
+.app-elyn{background:linear-gradient(145deg,#35445c,#172334);color:#d4e9ff}
+.elyn-mini,.elyn-screen{background:radial-gradient(ellipse at 50% 5%,#273a50,#111923 72%)}
+.elyn-screen{padding:clamp(16px,4vw,38px) 12px;display:grid;place-items:center}
+.elyn-diagram{min-width:0;width:min(100%,290px);display:grid;gap:12px;justify-items:center;color:#d7e8fb;text-align:center}
+.elyn-mini .elyn-diagram{padding:0 12px 22px;gap:9px;transition:transform .3s ease}
+.elyn-wordmark{display:flex;align-items:center;gap:9px;justify-content:center}
+.elyn-mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid #6d91b7;border-radius:10px;background:#22364d;color:#bfddff}
+.elyn-mark svg{width:26px;height:26px}
+.elyn-wordmark strong{font-size:clamp(22px,4vw,34px);font-weight:800;letter-spacing:.1em;line-height:1}
+.elyn-flow{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;font:9px ui-monospace,monospace}
+.elyn-flow span{padding:8px 4px;border:1px solid #607b9a;border-radius:6px;background:#192638;min-width:0;flex:1;white-space:nowrap}
+.elyn-flow span:nth-of-type(3){background:#334967;color:#f0f7ff;border-color:#91b8e5}
+.elyn-flow i{font-style:normal;color:#a7c7e6;flex-shrink:0}
+.elyn-diagram p,.project .elyn-diagram p{font:10px ui-monospace,monospace;color:#a9bdd5;margin:0}
+.project:hover .elyn-diagram{transform:translateY(-2px)}
+@media(max-width:350px){.project-dock{gap:2px;padding-inline:5px}.dock-app{font-size:8px}.dock-icon{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){.elyn-diagram,.project:hover .elyn-diagram{transform:none;transition:none}}
