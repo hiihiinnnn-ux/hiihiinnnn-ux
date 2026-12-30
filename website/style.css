@@ -222,3 +222,54 @@
 .project:hover .elyn-diagram{transform:translateY(-2px)}
 @media(max-width:350px){.project-dock{gap:2px;padding-inline:5px}.dock-app{font-size:8px}.dock-icon{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){.elyn-diagram,.project:hover .elyn-diagram{transform:none;transition:none}}
+
+/* Developer tools and campus projects */
+.project-dock{grid-template-columns:repeat(6,minmax(0,1fr))}
+.app-vpn{background:#0a0c10}
+.app-nida{background:#142130}
+.app-reels{background:linear-gradient(145deg,#777fdd,#363871 72%)}
+.project-links{display:flex;align-items:center;gap:20px;margin-top:auto;flex-wrap:wrap}
+.project-links a+a{color:#bcc5d0}
+.vpn-project{grid-column:1/-1}
+.vpn-project .project-top{justify-content:flex-start}
+.vpn-project .project-arrow{margin-left:auto;flex:none}
+.vpn-screen{width:92%;border-color:#475363}
+.vpn-scene{isolation:isolate;display:grid;place-items:center;position:relative;overflow:hidden;width:100%;height:100%;background:radial-gradient(ellipse at 50% 40%,#263343,#10151c 64%,#0b0e13)}
+.vpn-orbit{position:relative;display:grid;place-items:center;width:100%;height:100%;padding-bottom:44px;background:repeating-radial-gradient(circle at 50% calc(50% - 22px),transparent 0 26px,#acccff1e 27px,transparent 28px 32px)}
+.vpn-orbit img{width:clamp(86px,9vw,132px);height:auto;filter:drop-shadow(0 9px 15px #0008)}
+.vpn-platforms{position:absolute;bottom:0;inset-inline:0;display:grid;grid-template-columns:1fr 1fr;background:#10161fe8;border-top:1px solid #ffffff1c;padding:11px 0;text-align:center;color:#a6b6c9;font:11px/1.5 ui-monospace,monospace}
+.vpn-platforms span+span{border-left:1px solid #ffffff33}
+.vpn-platforms b{display:block;color:#edf3fa;font:600 13px/1.45 system-ui}
+.vpn-screen .vpn-scene{height:clamp(155px,19vw,272px)}
+.vpn-screen .vpn-orbit img{width:clamp(74px,8vw,124px)}
+.vpn-mini{height:242px}
+.nida-mini{background:radial-gradient(circle at 50% 30%,#334c6b,#121d2d 72%)}
+.nida-voice{display:grid;justify-items:center;gap:7px;margin-top:-12px}
+.nida-voice img{width:76px;height:76px;filter:drop-shadow(0 5px 14px #75b8ff55)}
+.nida-voice span{color:#e4f2ff;border-radius:22px;background:#182337;border:1px solid #ffffff29;padding:7px 15px;font:12px system-ui}
+.reels-mini{background:radial-gradient(ellipse at center,#373962,#141527)}
+.reels-stack,.reels-stack:before,.reels-stack:after{border-radius:14px;border:1px solid #b6c0ff78;background:linear-gradient(150deg,#797fdd,#222849);width:74px;height:110px}
+.reels-stack{display:grid;place-items:center;position:relative;box-shadow:0 9px 20px #07071599;margin-bottom:9px}
+.reels-stack svg{width:43px}
+.reels-stack:before,.reels-stack:after{content:"";position:absolute;z-index:-1;transform:translateX(-45px) rotate(-14deg) scale(.88);opacity:.6}
+.reels-stack:after{transform:translateX(45px) rotate(14deg) scale(.88)}
+@media(min-width:701px){
+ .vpn-project{flex-direction:row;align-items:stretch}
+ .vpn-mini{width:43%;height:auto;min-height:280px;border:0;border-right:1px solid #303b47}
+ .vpn-mini .vpn-scene{position:absolute;inset:0}
+ .vpn-project .project-content{padding:clamp(22px,3vw,40px)}
+ .vpn-project h3{font-size:32px}
+}
+@media(max-width:700px){
+ .vpn-screen .vpn-scene{height:clamp(150px,44vw,235px)}
+ .vpn-screen .vpn-platforms{padding:5px 0;font-size:9px}
+ .vpn-screen .vpn-platforms b{font-size:11px}
+ .vpn-project .category{font-size:8px}
+ .vpn-mini .vpn-orbit img{width:108px}
+ .project-dock .dock-icon{width:min(38px,9vw);height:min(38px,9vw)}
+}
+@media(max-width:370px){.nav-links{font-size:11px}.vpn-project .project-top{gap:7px}}
+@media(prefers-reduced-motion:no-preference){
+ .vpn-orbit img,.nida-voice img{transition:transform .4s ease}
+ .vpn-project:hover .vpn-orbit img,.nida-project:hover .nida-voice img{transform:translateY(-4px) scale(1.06)}
+}

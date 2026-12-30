@@ -3,6 +3,7 @@
   <br />
   <img src="./assets/focus.svg" alt="AI agents, model inference, system design and kernel-level interests" width="100%" />
   <br /><br />
+  <a href="https://vpn.e-os.space/"><img src="https://img.shields.io/badge/E--VPN-273546?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white" alt="E-VPN developer preview" /></a>
   <a href="https://e-os.space/"><img src="https://img.shields.io/badge/EL--OS-333333?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="EL-OS" /></a>
   <a href="https://github.com/hiihiinnnn-ux/ELYN"><img src="https://img.shields.io/badge/ELYN-333333?style=for-the-badge&amp;logo=llvm&amp;logoColor=white" alt="ELYN Systems Programming Language" /></a>
   <a href="https://elsai.space/"><img src="https://img.shields.io/badge/EL.ai-333333?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="EL.ai" /></a>
@@ -18,50 +19,45 @@
 
 ## 01 / About me
 
-I'm an **AI Engineer and Systems Builder**, currently studying in the Software Department at the University of Babylon, College of Information Technology. My work focuses on AI engineering, LLM-powered products, system design, backend engineering and reliable infrastructure.
+I’m Ali Raed, a software student at the University of Babylon in Iraq. I build Arabic and English AI applications, backend services and systems software. I also wrote [*EL’s Prompt Engineering*](https://zenodo.org/records/24344227), a 12-chapter book that includes a case study of EL.ai.
 
-I build AI applications and agents, work with prompt engineering and model training, integrate large language models (LLMs), design secure APIs and database architectures, and deploy real-world software products. My technical interests also include network engineering, Linux internals, kernel-level systems and performance. My work on EL.ai brings together AI model integration, Iraqi Arabic experiences, authentication, conversation management and production deployment. I created **ELYN**, my own TypeScript-inspired systems programming language, designed for kernel, operating-system and low-level software development with a compiler architecture in TypeScript targeting native code through LLVM. I'm also building **EL Engine**, a visual AI and agent-workflow workspace, and I authored *EL's Prompt Engineering: From Instructions to Intelligent Systems*.
+[Portfolio](https://a.e-os.space/) · [CV (PDF)](./website/Ali_Raed_CV.pdf) · [Get in touch](https://t.me/i64vn)
 
-```yaml
-role: AI Engineer | Systems Builder
-location: Iraq
-education: University of Babylon | College of IT | Software Department
-focus:
-  - AI engineering, agents and LLM-powered applications
-  - System design, backend engineering and API development
-  - Prompt engineering and model training
-  - Network engineering and deployment
-  - Deployment engineering, CI/CD and cloud infrastructure
-  - Databases, authentication and infrastructure
-  - Programming language design, compiler engineering and LLVM
-  - Linux internals and kernel-level systems
-  - Arabic and English product experiences
-```
+### Recent work
+
+- **[E-VPN](https://vpn.e-os.space/)** — I built a VPN client for developers. Android imports WireGuard profiles and reports handshake age. Windows controls Cloudflare WARP and checks the network adapter before showing a connection. [Android and Windows downloads](https://vpn.e-os.space/) · [Source](https://github.com/hiihiinnnn-ux/E-VPN)
+- **[EL-OS Genesis 0.0.4](https://github.com/hiihiinnnn-ux/E-OS/releases/tag/v0.0.4-genesis)** — I released the desktop with a split-pane terminal, file manager and update manager. My work on the EL Kernel continues separately.
+- **[ELYN K2](https://github.com/hiihiinnnn-ux/ELYN/tree/main/kernel-demo)** — I used my language to write a physical memory allocator that clears and recycles 4 KiB pages in a 32-bit x86 guest.
 
 ## 02 / EL Ecosystem
 
 <div align="center">
-  <img src="./assets/ecosystem-v3.svg" alt="EL ecosystem portfolio map: AI, infrastructure, EL-OS, ELYN systems programming language, gaming, research and services" width="100%" />
+  <img src="./assets/ecosystem-v4.svg" alt="EL ecosystem portfolio map: EL.ai, Nida, E-VPN, EL-OS, ELYN, AI infrastructure, gaming and research" width="100%" />
 </div>
 
-*Portfolio architecture — grouped by engineering domain, not a claim of runtime integration.*
+*The map groups independent projects by engineering domain.*
 
 ### Project directory
 
 | Project | What I'm building | Link |
 | :--- | :--- | :--- |
+| **E-VPN** | Android and Windows VPN clients with local network diagnostics. Developer preview. | [Website](https://vpn.e-os.space/) · [Source](https://github.com/hiihiinnnn-ux/E-VPN) |
+| **Nida** | Windows assistant for timers and app shortcuts. Accepts spoken English and typed English or Iraqi Arabic. | [Demo](https://nida.elsai.space/#demo) · [Source](https://github.com/hiihiinnnn-ux/NIDA) |
+| **EL AI Pocket** | Compact and expanded mobile layouts in SwiftUI and Jetpack Compose. | [Source](https://github.com/hiihiinnnn-ux/EL-AI-Pocket) |
 | **EL.ai** | Bilingual AI chat platform with Iraqi Arabic experiences, conversation history and model integration. | [Visit EL.ai](https://elsai.space/) |
 | **EL Engine** | Visual AI workspace for mind maps, architecture diagrams, agent workflows and local-model integrations, with review-before-apply controls. | [Explore EL Engine](https://graph.elsai.space/) |
 | **EL for AI** | AI services initiative focused on practical AI solutions, automation and engineering services. | [Instagram @elforai.co](https://www.instagram.com/elforai.co/) |
-| **Alsaf AI Engine** | Inference gateway, application keys, quotas and usage management. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
-| **EL-OS** | Operating systems engineering, Linux and kernel research. | [Website](https://e-os.space/) · [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
-| **ELYN** | My own systems programming language: TypeScript-inspired syntax, a TypeScript-based compiler architecture targeting LLVM native code, and a design focused on kernels, operating systems and low-level software. | [Repository](https://github.com/hiihiinnnn-ux/ELYN) |
-| **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Repository](https://github.com/hiihiinnnn-ux/E-UPLINK) |
+| **Alsaf AI Engine** | Shared inference gateway with app-specific spending limits, developer quotas, streaming and audit logs. | [Repository](https://github.com/hiihiinnnn-ux/Engine) |
+| **EL-OS** | Two-part OS project covering the Genesis desktop and independent EL Kernel research. | [Website](https://e-os.space/) · [Repository](https://github.com/hiihiinnnn-ux/E-OS) |
+| **ELYN** | A systems language with a TypeScript compiler that emits LLVM IR and native objects. | [Repository](https://github.com/hiihiinnnn-ux/ELYN) |
+| **EL: UPLINK** | Unreal Engine 5 / C++ engineering simulation. Engineer Your World. | [Play](https://uplink.e-os.space/) |
 
 ### Independent & university projects
 
 | Project | Focus | Link |
 | :--- | :--- | :--- |
+| **SafReels** | Student profiles, original videos and shared Instagram links in a campus feed. | [Demo](https://reels.elsai.space/#preview) · [Source](https://github.com/hiihiinnnn-ux/reels) |
+| **For Engineers / هندِسها** | Interactive energy labs, power dispatch simulation and research tools. | [Source](https://github.com/hiihiinnnn-ux/for-engineers) |
 | **Chipfinder** | Map-based discovery concept for electronics components and local suppliers in Iraq. | [Visit Chipfinder](https://chipfinder.space/) |
 | **EL Ideas / نريدها** | University ideas, voting and moderation. | [Visit](https://ideas.elsai.space/) |
 | **DARB** | Transport platform, reservations and operator tools. | [Repository](https://github.com/hiihiinnnn-ux/H) |
@@ -75,11 +71,11 @@ focus:
 
   **EL's Prompt Engineering: From Instructions to Intelligent Systems**
 
-  **By Ali Raed · First Edition (2026) · 96 pages · 12 chapters · English**
+  **By Ali Raed · First Edition (2026) · 85 pages in the reviewed edition · 12 chapters · English**
 
-  An AI engineering book covering prompts, context engineering, retrieval, tool calling, agent design, prompt security, evaluation and practical AI systems — including an EL.ai case study.
+  I wrote this book under the supervision of Yasser Saad Al-Khazraji. It covers retrieval, tool calling, agent design, prompt security and evaluation. The reviewed edition includes feedback from 23 people in the EL.ai case study.
 
-  <a href="https://github.com/hiihiinnnn-ux/prompt-engineering/blob/main/BOOK.md"><img src="https://img.shields.io/badge/READ_THE_BOOK-333333?style=for-the-badge&amp;logo=bookstack&amp;logoColor=white" alt="Read EL's Prompt Engineering online" /></a>
+  <a href="https://github.com/hiihiinnnn-ux/prompt-engineering/blob/main/BOOK.md"><img src="https://img.shields.io/badge/EARLIER_ONLINE_EDITION-333333?style=for-the-badge&amp;logo=bookstack&amp;logoColor=white" alt="Read the earlier online edition" /></a>
   <a href="https://github.com/hiihiinnnn-ux/prompt-engineering"><img src="https://img.shields.io/badge/BOOK_REPOSITORY-454545?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Book repository" /></a>
   <a href="https://zenodo.org/records/24344227"><img src="https://img.shields.io/badge/READ_ON_ZENODO-383838?style=for-the-badge&amp;logoColor=white" alt="EL’s Prompt Engineering — published record on Zenodo" /></a>
 
@@ -91,7 +87,7 @@ focus:
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,java&amp;theme=dark&amp;perline=6" alt="TypeScript, JavaScript, Python, Java" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,cs&amp;theme=dark&amp;perline=6" alt="TypeScript, JavaScript, Python, Java, C#" />
 
 **Backend & databases**
 
@@ -137,7 +133,7 @@ focus:
 | Model training | Model training workflows, experimentation and evaluation |
 | Data & analytics | Data analysis, relational databases and SQL |
 | Application security | Authentication, SSO, sessions and rate limiting |
-| Network engineering | Network fundamentals, router configuration and connectivity |
+| Network engineering | WireGuard profile handling, Cloudflare WARP integration, adapter status and DNS diagnostics |
 | Deployment | VPS, Linux, Docker, cloud deployment and CI/CD |
 | Systems & kernel engineering | Linux internals, operating-system architecture, kernel concepts and performance |
 | Language & compiler engineering | ELYN, TypeScript-inspired language design, LLVM code-generation target and low-level software |
@@ -203,12 +199,14 @@ I work across the software delivery lifecycle, from source control and automated
 
 ```yaml
 building:
+  - E-VPN for Android and Windows
+  - Nida for Windows and SafReels for Alsaf
   - EL.ai and AI-powered applications
   - EL Engine: visual AI systems and agent workflows
   - EL for AI: practical AI services and solutions
   - EL-OS: operating systems and kernel engineering
   - ELYN: systems programming language and native compiler design
-  - EL: UPLINK: Unreal Engine simulation
+  - "EL: UPLINK — Unreal Engine simulation"
   - Alsaf AI Engine and EL Ideas
   - AI agents, model integration and LLM workflows
   - Prompt engineering and model training

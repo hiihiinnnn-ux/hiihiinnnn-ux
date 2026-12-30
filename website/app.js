@@ -12,7 +12,8 @@ const dock = [...document.querySelectorAll('[data-workbench]')];
 const panels = [...document.querySelectorAll('[data-panel]')];
 const previews = {
   ai: {name:'EL.ai', kind:'AI platform', url:'https://elsai.space/'},
-  os: {name:'EL-OS', kind:'Operating system · in development', url:'https://e-os.space/'},
+  vpn: {name:'E-VPN', kind:'Developer VPN', url:'https://vpn.e-os.space/'},
+  os: {name:'EL-OS', kind:'Genesis 0.0.4', url:'https://e-os.space/'},
   elyn: {name:'ELYN', kind:'Systems programming language', url:'https://github.com/hiihiinnnn-ux/ELYN'},
   graph: {name:'EL Graph', kind:'Agent workflows', url:'https://graph.elsai.space/'},
   darb: {name:'DARB', kind:'Transport application', url:'#project-darb'}
