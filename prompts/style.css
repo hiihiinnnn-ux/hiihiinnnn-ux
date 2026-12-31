@@ -59,3 +59,26 @@ details summary:after{position:absolute;inset-inline-end:3px;top:0}
 @media(max-width:880px){h1{font-size:min(16vw,110px)}.hero{gap:35px}.intro p{max-width:48ch}}
 @media(max-width:520px){.caption{font-size:11px}.action{padding:13px 16px;font-size:14px;gap:7px}.action svg{width:18px}.intro p{max-width:38ch}.tabs,.panel,.flip{margin-inline:13px}.demoHead{padding-inline:18px}.panel .text{min-height:9em;font-size:14px}.actions{margin-top:25px}.stage{height:125px}.mock{border-radius:31px}nav{gap:14px}nav button{padding:5px 11px}.brand img{width:32px;height:32px}.brand{gap:6px}.ftlinks{gap:17px}}
 @media(max-width:370px){nav{gap:8px}.action{font-size:13px;padding-inline:11px}.brand{font-size:16px}.flip small{font-size:11px}.tabs button{font-size:13px}.hero .actions{gap:6px}}
+
+/* The book */
+#book{border-top:1px solid #ffffff20;display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:40px;padding:64px 0 70px}
+.book-art{display:grid;place-items:center;position:relative;perspective:980px;isolation:isolate;direction:ltr}
+.book-art:before{content:"";position:absolute;inset:-12% -5%;background:radial-gradient(ellipse closest-side,#ffffff1f,transparent);z-index:-1}
+.book-volume{position:relative;width:min(68%,226px);transform:rotateY(-14deg) rotateZ(-3deg);transform-style:preserve-3d;box-shadow:0 25px 32px -7px #000b;border-radius:2px 6px 6px 2px}
+.book-volume img{display:block;width:100%;height:auto;border-radius:inherit}
+.book-volume:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ffffff1c,transparent 3%,#0005 4%,#fff1 5%,transparent 8%),linear-gradient(125deg,#ffffff0d,transparent 54%);border:1px solid #ffffff21;border-radius:inherit}
+.book-volume:after{content:"";position:absolute;top:1%;height:98%;left:100%;width:20px;background:repeating-linear-gradient(90deg,#aaa 0,#eee 1px,#bbb 2px);transform:rotateY(90deg);transform-origin:left;border-right:3px solid #28292c}
+.book-copy{min-width:0}
+#book-title{margin:17px 0 4px;font:600 clamp(35px,4vw,54px)/1.12 'Segoe UI',Arial,sans-serif;letter-spacing:-.055em;color:#f5f5f5}
+.book-copy .book-subtitle{font-size:clamp(17px,1.6vw,22px);color:#ccc;letter-spacing:-.025em}
+.book-copy .book-byline{margin:8px 0 20px;font-size:14px;color:#aaa}
+.book-copy p{max-width:63ch}
+.book-copy .actions{margin:25px 0 14px}
+[dir=rtl] .book-copy [dir=ltr]{text-align:right}
+[dir=rtl] .book-copy p:not([dir]){line-height:1.8}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .book-volume{transition:transform .45s ease}
+ .book-art:hover .book-volume{transform:translateY(-6px) rotateY(-5deg) rotateZ(-1deg)}
+}
+@media(max-width:880px){#book{grid-template-columns:1fr;gap:36px;padding:44px 0;text-align:center}.book-volume{width:min(46vw,190px)}.book-copy p{margin-inline:auto}[dir=rtl] .book-copy [dir=ltr]{text-align:center}.book-art:before{inset:-12% 0}}
+@media(max-width:520px){nav a.external{display:none}#book-title{font-size:clamp(25px,7.85vw,38px)}.book-copy .book-subtitle{font-size:16px}.book-copy .book-byline{font-size:13px}.book-volume:after{width:14px}.book-copy .action{padding-inline:13px}.book-copy .actions{gap:8px}}
